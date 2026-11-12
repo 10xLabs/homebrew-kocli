@@ -6,7 +6,7 @@ require_relative "lib/private"
 class Kocli < Formula
   desc "Internal Kolors CLI"
   homepage "https://github.com/10xLabs/kocli"
-  version "1.52.0"
+  version "1.53.0"
   license "MIT"
 
   depends_on "git"
@@ -14,16 +14,16 @@ class Kocli < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/10xLabs/kocli/releases/download/v1.52.0/kocli_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "16d3e4636219bb72ca655b8552d42377a3539e5c1ed62f3ed466df1532583e92"
+      url "https://github.com/10xLabs/kocli/releases/download/v1.53.0/kocli_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "2050ee2e72c0990ce6d509a5b29a0b238e0643af247f48a995c90481ecce8f82"
 
       def install
         bin.install "ko"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/10xLabs/kocli/releases/download/v1.52.0/kocli_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "4111ddcf06a8375f7c977839421ad199edd0c7d5b4b1509bb9db11addea6bf75"
+      url "https://github.com/10xLabs/kocli/releases/download/v1.53.0/kocli_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "7a668b109ec13ec74814b1bf7a795691b494efff221bcc10cf397e967d40d17c"
 
       def install
         bin.install "ko"
@@ -33,15 +33,15 @@ class Kocli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/10xLabs/kocli/releases/download/v1.52.0/kocli_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "94700187ed5affbde655ed7fc959dc957f1e4800cc8bc1ae5e9916b37a3d3634"
+      url "https://github.com/10xLabs/kocli/releases/download/v1.53.0/kocli_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "800578b0e5cf7a1e39e1ad8da67913e3b571a266132d2b7a1d80b68b0d27869d"
       def install
         bin.install "ko"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/10xLabs/kocli/releases/download/v1.52.0/kocli_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "726bf33d72b22a878e0fd9040c36ca8dfecba06deaa37bbe8ac7585a243073b3"
+      url "https://github.com/10xLabs/kocli/releases/download/v1.53.0/kocli_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "ca5d724ca4bcfdb6d3a6f1c39e94edf4fe8c157d381176729c11c5a9e5056bc4"
       def install
         bin.install "ko"
       end
